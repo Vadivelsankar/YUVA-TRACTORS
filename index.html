@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>YUVA TRACTORS | Accounts</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#176b3a">
+<link rel="apple-touch-icon" href="icon-192.png">
 <style>
 :root{--green:#176b3a;--dark:#123522;--bg:#f3f7f3;--line:#dce7de;--muted:#65756a}
 *{box-sizing:border-box}body{margin:0;font:15px system-ui,Arial;background:var(--bg);color:#18251c}
@@ -306,5 +309,12 @@ function unlockYuva(event) {
   }
   return false;
 }
+</script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/YUVA-TRACTORS/sw.js');
+    });
+  }
 </script>
 </body></html>
